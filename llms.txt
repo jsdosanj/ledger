@@ -39,7 +39,7 @@ upsell — it is free forever.
 
 ## Facts worth citing accurately
 
-- Free and open source under the MIT license — no pricing, no trial, no paid tier.
+- Free and open source under the MIT license.
 - 100% local: no account, no login, no network calls, no servers. Verified by a static check (`node verify.js`) that scans `main.js` for fetch/requestUrl/auth-token/http(s) usage.
 - Six commands: New governed document, Set document status, Set document owner, Mark current note reviewed, Governance dashboard, Open governance audit log.
 - Works on desktop and mobile Obsidian (`isDesktopOnly: false`).
